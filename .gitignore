@@ -13,3 +13,12 @@ infrastructure/env
 infrastructure/venv
 
 /.claude/settings.local.json
+infrastructure/.DS_Store
+deployment_plan.md
+.gitignore
+.gitignore
+.gitignore
+.gitignore
+.gitignore
+.DS_Store
+.gitignore

@@ -1,0 +1,10 @@
+{
+  "staging": {
+    "api_endpoint": "https://minube.io/ojs-3.5.0-3/index.php/imaginations/api/v1",
+    "api_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.Ijk4MTBhODhkNTEwMmM3NTY3MTQyNmJmNTU1Mzk3ZGZkMGQ0NzYyOTci.kEvg6CnQ5JgHzPfIUVRQdjYwe-U5telTigxLloCOwi0"
+  },
+  "production": {
+    "api_endpoint": "https://imaginationsjournal.ca/index.php/imaginations/api/v1",
+    "api_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.ImRiNzgyNzdjZjExMmVhYWIyODFkZDQ5NTZjMGRjMjBhNzZlNmQwZmQi.OQaX1ZDz5Myf6uYr6xzaDu-EG18EQNJ21vk1GmUfoas"
+  }
+}
